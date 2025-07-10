@@ -30,7 +30,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [https://github.com/krrish105/entertainment-web](https://github.com/krrish105/entertainment-web)
+- Solution URL: [https://github.com/karishma-dev/entertainment-web](https://github.com/karishma-dev/entertainment-web)
 - Live Site URL: [https://entertainment-web-three.vercel.app/](https://entertainment-web-three.vercel.app/)
 
 ## My process
@@ -50,7 +50,7 @@ Users should be able to:
 ## Author
 
 - Portfolio: [Karishma](https://www.karishma.dev/)
-- Frontend Mentor - [Krrish105](https://www.frontendmentor.io/profile/Krrish105)
-- Twitter - [\_karishma10](https://twitter.com/_karishma10)
+- Frontend Mentor - [karishma-dev](https://www.frontendmentor.io/profile/karishma-dev)
+- Twitter - [_karishma10](https://twitter.com/_karishma10)
 - LinkedIn - [Karishma Garg](https://www.linkedin.com/in/karishma-garg-)
-- CodePen - [Krrish105](https://codepen.io/krrish105)
+- CodePen - [karishma-dev](https://codepen.io/karishma-dev)
